@@ -1,0 +1,58 @@
+[
+  {
+    "id":1,
+    "name":"L001 Chair",
+    "price": 100,
+    "image":"photos/chair1.png"
+
+  },
+  {
+    "id":2,
+    "name":"L002 Chair",
+    "price": 200,
+    "image":"photos/chair2.png"
+
+  },
+  {
+    "id":3,
+    "name":"L003 Chair",
+    "price": 500,
+    "image":"photos/chair3.png"
+
+  },
+  {
+    "id":4,
+    "name":"L004 Chair",
+    "price": 100,
+    "image":"photos/chair4.png"
+
+  },
+  {
+    "id":5,
+    "name":"L005 Chair",
+    "price": 1000,
+    "image":"photos/chair5.png"
+
+  },
+  {
+    "id":6,
+    "name":"L006 Chair",
+    "price": 100,
+    "image":"photos/chair6.png"
+
+  },
+  {
+    "id":7,
+    "name":"L007 Chair",
+    "price": 100,
+    "image":"photos/chair7.png"
+
+  },
+  {
+    "id":8,
+    "name":"L008 Chair",
+    "price": 100,
+    "image":"photos/chair8.png"
+
+  }
+]

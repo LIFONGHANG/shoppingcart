@@ -1,0 +1,239 @@
+/* Header */
+@keyframes displaycart{
+  from{
+    opacity: 0;
+  }
+  to{
+    opacity: 1;
+  }
+}
+@keyframes removecart{
+  from{
+    opacity: 1;
+  }
+  to{
+    opacity: 0;
+  }
+}
+.header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0vh 5vh;
+}
+.header-text{
+  font-weight: bold;
+  font-size: larger;
+}
+
+.header button{
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  
+}
+.span{
+  color: white;
+  border-radius: 50%;
+  margin-left: -8px;
+  background-color: red;
+  padding: 2px 6px;  
+  
+}
+
+/* whole card */
+.product-card{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  text-align: center;
+  border-radius:10px;
+  border: solid 1px ;
+  width: 40vh;
+  line-height: 50%;
+  
+}
+.whole-item{
+  display: grid;
+  align-items: center;
+  grid-template-columns: repeat(4,1fr);
+  justify-items:center;
+  gap: 20px;
+}
+.product-card button{
+  width: 20vh;
+  align-self: center;
+  margin: 2vh 3vh;
+}
+
+.product-card img{
+  justify-self: center;
+  align-self: center;
+  height: 20vh;
+  background-color: transparent;
+  box-sizing: 10px 10px 3px black;
+  margin: 1vh 0vh;
+}
+
+
+
+/* Button add to cart */
+.addshop{
+  border: none;
+  justify-content: center;
+  align-items: center;
+  margin-top: 4vh;
+  background-color: #22223b;
+  color: white;
+  padding: 1vh 3vh;
+  border-radius: 5px;
+  cursor: pointer;
+  
+}
+.addshop:hover{
+  background-color: rgb(116, 106, 106);
+}
+.addshop:active{
+  /* box-shadow: 0 5px #666; */
+  transform: translateY(1px)
+}
+.price{
+  font-weight: bold;
+  font-size: larger;
+}
+
+
+/* Display cart */
+.displayshoplist{
+  overflow-y: scroll;
+  height: 82vh;
+}
+.display-cart{
+  background-color:#003049 ;
+  color: white;
+  width: 50vh;
+  position: fixed;
+  inset: 0 0 0 auto;
+  display: none;
+  animation: displaycart 0.5s ease forwards;
+}
+.closestyle{
+ transition:transform 2s ease 0s ;
+}
+.display-cart h2{
+  font-weight: bold;
+  position: relative;
+  left: 2vh;
+}
+.buttoncartdiv{
+  display: flex;
+  justify-content: space-between;
+}
+.buttoncartdiv button{
+  padding: 10px 60px;
+  cursor: pointer;
+  border-radius: 10px;
+  border: none;
+}
+/* .display-cart button{
+  position: sticky;
+  width: 24vh;
+  margin: 1px;
+  top: 95vh;
+  padding: 1.5vh 7vh;
+  border-radius: 5px;
+  font-weight: bold;
+  border: none;
+} */
+.close-btn{
+  color: black;
+}
+.check-out-btn{
+  background-color: #faa307;
+  color: white;
+}
+
+/* Cart */
+.eachcart {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 45vh;
+}
+
+/* Product image */
+.eachcart img {
+  width: 50px;
+  height: 60px;
+  
+  border-radius: 6px;
+}
+
+/* Product name and price text */
+.eachcart p {
+  margin: 0;
+  font-size: 15px;
+  color: white;
+  /* padding: 10px; */
+}
+
+/* Price */
+.eachcart .price {
+  font-weight: bold;
+  color:white;
+}
+.detailitem{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  
+}
+/* Quantity button wrapper */
+.quantitybtn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Decrease/Increase buttons */
+.increasebtn,
+.decreasebtn {
+  width: 25px;           /* small circle size */
+  height: 25px;
+  padding: 10px;            /* remove extra spacing */
+  border: none;
+  border-radius: 50%;    /* circle */
+  background-color: #007bff;
+  color: white;
+  font-size: 20px;       /* smaller text fits inside */
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.increasebtn:hover,
+.decreasebtn:hover {
+  background-color: #0056b3;
+}
+
+
+.quantitybtn button:hover {
+  background-color: #0056b3;
+}
+
+/* Quantity text */
+.quantitybtn .quantity {
+  /* font-size: 16px; */
+  font-weight: bold;
+  text-align: center;
+  /* display: inline-block; */
+}
